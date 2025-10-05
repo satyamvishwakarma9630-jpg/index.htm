@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Satyam - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Satyam</a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__close" id="nav-close">&#10005;</div>
+      </div>
+      <div class="nav__toggle" id="nav-toggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="home section" id="home">
+      <div class="home__container container grid">
+        <div class="home__data">
+          <h1 class="home__title">Hi, I'm <span class="home__title-color">Satyam</span></h1>
+          <h3 class="home__subtitle">A passionate Web Developer</h3>
+          <p class="home__description">Creating modern, responsive, and user-friendly websites.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <h2 class="section__title">About Me</h2>
+      <div class="about__container container grid">
+        <div class="about__data">
+          <p class="about__description">
+            I'm a dedicated web developer with experience in Python, SQL, C++, and modern frameworks. I love creating responsive and user-friendly websites that make a difference.
+          </p>
+          <div class="about__info">
+            <div>
+              <span class="about__info-title">Skills</span>
+              <ul class="about__skills-list">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>C++</li>
+                <li>HTML & CSS3</li>
+                <li>Dynatrace</li>
+                <li>Docker</li>
+                <li>Kubernetes</li>
+              </ul>
+            </div>
+            <div>
+              <span class="about__info-title">Education</span>
+              <p>B.Tech in Computer Science and AI from AIST</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <h2 class="section__title">My Projects</h2>
+      <div class="projects__container container grid">
+        <article class="projects__card">
+          <h3 class="projects__title">10 C++ Projects</h3>
+          <p class="projects__description">Developed various projects using C++.</p>
+          <a href="#" class="button button--flex button--small projects__button">View Projects</a>
+        </article>
+        <article class="projects__card">
+          <img src="https://via.placeholder.com/300x200?text=Project+2" alt="Project 2" class="projects__img" />
+          <h3 class="projects__title">Technologies Master</h3>
+          <p class="projects__description">15+ projects across various technologies.</p>
+          <a href="#" class="button button--flex button--small projects__button">View Projects</a>
+        </article>
+        <article class="projects__card">
+          <img src="https://via.placeholder.com/300x200?text=Project+3" alt="Project 3" class="projects__img" />
+          <h3 class="projects__title">Project 3</h3>
+          <p class="projects__description">Description of project 3.</p>
+          <a href="#" class="button button--flex button--small projects__button">View Projects</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <h2 class="section__title">Contact Me</h2>
+      <div class="contact__container container">
+        <form action="#" class="contact__form">
+          <input type="text" name="name" placeholder="Your Name" class="contact__input" required />
+          <input type="email" name="email" placeholder="Your Email" class="contact__input" required />
+          <textarea name="message" placeholder="Your Message" class="contact__input" rows="5" required></textarea>
+          <button type="submit" class="button button--flex">Send Message</button>
+        </form>
+        <div class="contact__socials">
+          <a href="https://github.com/yourusername" target="_blank" class="contact__social-link">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" class="contact__social-link">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container container">
+      <p class="footer__copy">&#169; 2024 Satyam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
